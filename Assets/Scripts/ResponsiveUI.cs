@@ -14,6 +14,7 @@ public class ResponsiveUI : MonoBehaviour
 
     void Start()
     {
+
         UpdateUI();
 
         lastWidth = Screen.width;
@@ -34,16 +35,19 @@ public class ResponsiveUI : MonoBehaviour
     public void Set16_9()
     {
         Screen.SetResolution(1920, 1080, FullScreenMode.Windowed);
+        uiManager.pause = false;
     }
 
     public void Set3_4()
     {
         Screen.SetResolution(720, 960, FullScreenMode.Windowed);
+        uiManager.pause = false;
     }
 
     public void Set21_9()
     {
         Screen.SetResolution(1920, 823, FullScreenMode.Windowed);
+        uiManager.pause = false;
     }
 
 
