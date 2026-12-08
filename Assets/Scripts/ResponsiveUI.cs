@@ -79,6 +79,10 @@ public class ResponsiveUI : MonoBehaviour
 
         uiManager.SetUI(references);
         gachaVideoManager.SetUI(references);
+        if (SoundManager.Instance != null)
+        {
+            SoundManager.Instance.SetUI(references);
+        }
     }
 
 }

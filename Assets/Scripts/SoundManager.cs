@@ -2,11 +2,13 @@
 using UnityEngine.UI;
 using UnityEngine.Audio;
 using System.Collections;
-using UnityEngine.SceneManagement;
 
 public class SoundManager : MonoBehaviour
 {
     public static SoundManager Instance { get; private set; }
+
+    private HomeUIReferences currentUI;
+    private bool isInitialized = false;
 
     [Header("Audio Mixer")]
     public AudioMixer audioMixer;
@@ -92,8 +94,15 @@ public class SoundManager : MonoBehaviour
     {
         InitializeAudio();
         SetupAudioSources();
-        SetupUIControls();
+
+        isInitialized = true;
+
         ApplyAllAudioSettings();
+
+        if (currentUI != null)
+        {
+            SetupUIControls(currentUI);
+        }
     }
 
     private void InitializeAudio()
@@ -147,96 +156,75 @@ public class SoundManager : MonoBehaviour
         }
     }
 
-    private void SetupUIControls()
+    public void SetUI(HomeUIReferences references)
     {
-        soundToggle = FindSceneComponent<Toggle>("Sound Toggle");
+        if (references == null) return;
 
-        volumeSlider = FindSceneComponent<Slider>("Master Volume slider");
+        currentUI = references;
 
-        backgroundSlider = FindSceneComponent<Slider>("Background slider");
+        if (isInitialized)
+        {
+            SetupUIControls(references);
+        }
+    }
 
-        sfxSlider = FindSceneComponent<Slider>("SFX slider");
+    private void SetupUIControls(HomeUIReferences references)
+    {
+        if (soundToggle != null)
+            soundToggle.onValueChanged.RemoveListener(OnSoundToggleChanged);
 
-        gameplaySlider = FindSceneComponent<Slider>("Gameplay slider");
+        if (volumeSlider != null)
+            volumeSlider.onValueChanged.RemoveListener(OnMasterVolumeChanged);
 
+        if (backgroundSlider != null)
+            backgroundSlider.onValueChanged.RemoveListener(OnBackgroundVolumeChanged);
+
+        if (sfxSlider != null)
+            sfxSlider.onValueChanged.RemoveListener(OnSFXVolumeChanged);
+
+        if (gameplaySlider != null)
+            gameplaySlider.onValueChanged.RemoveListener(OnGameplayVolumeChanged);
+
+        soundToggle = references.soundToggle;
+        volumeSlider = references.masterVolumeSlider;
+        backgroundSlider = references.backgroundSlider;
+        sfxSlider = references.sfxSlider;
+        gameplaySlider = references.gameplaySlider;
+
+        // Toggle
         if (soundToggle != null)
         {
             soundToggle.SetIsOnWithoutNotify(isSoundEnabled);
-
-            soundToggle.onValueChanged.RemoveListener(OnSoundToggleChanged);
             soundToggle.onValueChanged.AddListener(OnSoundToggleChanged);
         }
 
+        // Master
         if (volumeSlider != null)
         {
             volumeSlider.SetValueWithoutNotify(masterVolume);
-
-            volumeSlider.onValueChanged.RemoveListener(OnMasterVolumeChanged);
             volumeSlider.onValueChanged.AddListener(OnMasterVolumeChanged);
         }
 
+        // Background
         if (backgroundSlider != null)
         {
             backgroundSlider.SetValueWithoutNotify(backgroundVolume);
-
-            backgroundSlider.onValueChanged.RemoveListener(OnBackgroundVolumeChanged);
             backgroundSlider.onValueChanged.AddListener(OnBackgroundVolumeChanged);
         }
 
+        // SFX
         if (sfxSlider != null)
         {
             sfxSlider.SetValueWithoutNotify(sfxVolume);
-
-            sfxSlider.onValueChanged.RemoveListener(OnSFXVolumeChanged);
             sfxSlider.onValueChanged.AddListener(OnSFXVolumeChanged);
         }
 
+        // Gameplay
         if (gameplaySlider != null)
         {
             gameplaySlider.SetValueWithoutNotify(gameplayVolume);
-
-            gameplaySlider.onValueChanged.RemoveListener(OnGameplayVolumeChanged);
             gameplaySlider.onValueChanged.AddListener(OnGameplayVolumeChanged);
         }
-    }
-
-    private void OnEnable()
-    {
-        SceneManager.sceneLoaded += OnSceneLoaded;
-    }
-
-    private void OnDisable()
-    {
-        SceneManager.sceneLoaded -= OnSceneLoaded;
-    }
-
-    private void OnSceneLoaded(Scene scene, LoadSceneMode mode)
-    {
-        StartCoroutine(RebindUIControls());
-    }
-
-    private IEnumerator RebindUIControls()
-    {
-        yield return null;
-
-        SetupUIControls();
-    }
-
-    private T FindSceneComponent<T>(string objectName)
-    where T : Component
-    {
-        T[] components = Resources.FindObjectsOfTypeAll<T>();
-
-        foreach (T component in components)
-        {
-            if (component == null) continue;
-
-            if (component.gameObject.name == objectName && component.gameObject.scene.IsValid() && component.gameObject.scene.isLoaded)
-            {
-                return component;
-            }
-        }
-        return null;
     }
 
     private float VolumeToDecibels(float volume)

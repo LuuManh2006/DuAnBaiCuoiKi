@@ -35,4 +35,11 @@ public class HomeUIReferences : MonoBehaviour
 
     [Header("Level Selection")]
     public Button[] levelButtons;
+
+    [Header("Sound Settings")]
+    public Toggle soundToggle;
+    public Slider masterVolumeSlider;
+    public Slider backgroundSlider;
+    public Slider sfxSlider;
+    public Slider gameplaySlider;
 }
