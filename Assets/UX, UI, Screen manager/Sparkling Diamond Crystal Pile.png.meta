@@ -1,0 +1,481 @@
+fileFormatVersion: 2
+guid: 9241e207d58c3654aa0a69e0c40f6b57
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -8367782268867625647
+    second: Sparkling Diamond Crystal Pile_0
+  - first:
+      213: -4531160386365635912
+    second: Sparkling Diamond Crystal Pile_1
+  - first:
+      213: 6312763299888052072
+    second: Sparkling Diamond Crystal Pile_2
+  - first:
+      213: 9169945729267236908
+    second: Sparkling Diamond Crystal Pile_3
+  - first:
+      213: 8217956869189040780
+    second: Sparkling Diamond Crystal Pile_4
+  - first:
+      213: 1143575661003926593
+    second: Sparkling Diamond Crystal Pile_5
+  - first:
+      213: -1855856445442006337
+    second: Sparkling Diamond Crystal Pile_6
+  - first:
+      213: 5260810896589593971
+    second: Sparkling Diamond Crystal Pile_7
+  - first:
+      213: 2659030579307920351
+    second: Sparkling Diamond Crystal Pile_8
+  - first:
+      213: 7336706674852185005
+    second: Sparkling Diamond Crystal Pile_9
+  - first:
+      213: -5046203751030576432
+    second: Sparkling Diamond Crystal Pile_10
+  - first:
+      213: 1941913848929508170
+    second: Sparkling Diamond Crystal Pile_11
+  - first:
+      213: -8699895172099457891
+    second: Sparkling Diamond Crystal Pile_12
+  - first:
+      213: -5243714700452226206
+    second: Sparkling Diamond Crystal Pile_13
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 1
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Sparkling Diamond Crystal Pile_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 1529
+        height: 1024
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 15d35526c5aafdb80800000000000000
+      internalID: -8367782268867625647
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sparkling Diamond Crystal Pile_1
+      rect:
+        serializedVersion: 2
+        x: 1450
+        y: 675
+        width: 11
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8b2ca5eb2a51e11c0800000000000000
+      internalID: -4531160386365635912
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sparkling Diamond Crystal Pile_2
+      rect:
+        serializedVersion: 2
+        x: 1486
+        y: 637
+        width: 17
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 86733f856c07b9750800000000000000
+      internalID: 6312763299888052072
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sparkling Diamond Crystal Pile_3
+      rect:
+        serializedVersion: 2
+        x: 52
+        y: 589
+        width: 9
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c20859a6e01324f70800000000000000
+      internalID: 9169945729267236908
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sparkling Diamond Crystal Pile_4
+      rect:
+        serializedVersion: 2
+        x: 1456
+        y: 449
+        width: 9
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c8a7e7f5b3c0c0270800000000000000
+      internalID: 8217956869189040780
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sparkling Diamond Crystal Pile_5
+      rect:
+        serializedVersion: 2
+        x: 48
+        y: 113
+        width: 41
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 14cebe7310ccedf00800000000000000
+      internalID: 1143575661003926593
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sparkling Diamond Crystal Pile_6
+      rect:
+        serializedVersion: 2
+        x: 1442
+        y: 145
+        width: 11
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fb26f47456cae36e0800000000000000
+      internalID: -1855856445442006337
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sparkling Diamond Crystal Pile_7
+      rect:
+        serializedVersion: 2
+        x: 1470
+        y: 141
+        width: 17
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 37d1ab133a7220940800000000000000
+      internalID: 5260810896589593971
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sparkling Diamond Crystal Pile_8
+      rect:
+        serializedVersion: 2
+        x: 218
+        y: 35
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fdbbc864936c6e420800000000000000
+      internalID: 2659030579307920351
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sparkling Diamond Crystal Pile_9
+      rect:
+        serializedVersion: 2
+        x: 222
+        y: 17
+        width: 37
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: da34dc769d731d560800000000000000
+      internalID: 7336706674852185005
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sparkling Diamond Crystal Pile_10
+      rect:
+        serializedVersion: 2
+        x: 998
+        y: 15
+        width: 23
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0da2493ac6848f9b0800000000000000
+      internalID: -5046203751030576432
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sparkling Diamond Crystal Pile_11
+      rect:
+        serializedVersion: 2
+        x: 1118
+        y: 29
+        width: 17
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a4bdadd5b5013fa10800000000000000
+      internalID: 1941913848929508170
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sparkling Diamond Crystal Pile_12
+      rect:
+        serializedVersion: 2
+        x: 1324
+        y: 23
+        width: 11
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d9c30eb5f63c34780800000000000000
+      internalID: -8699895172099457891
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sparkling Diamond Crystal Pile_13
+      rect:
+        serializedVersion: 2
+        x: 1340
+        y: 37
+        width: 17
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 26b1d0823459a37b0800000000000000
+      internalID: -5243714700452226206
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Sparkling Diamond Crystal Pile_0: -8367782268867625647
+      Sparkling Diamond Crystal Pile_1: -4531160386365635912
+      Sparkling Diamond Crystal Pile_10: -5046203751030576432
+      Sparkling Diamond Crystal Pile_11: 1941913848929508170
+      Sparkling Diamond Crystal Pile_12: -8699895172099457891
+      Sparkling Diamond Crystal Pile_13: -5243714700452226206
+      Sparkling Diamond Crystal Pile_2: 6312763299888052072
+      Sparkling Diamond Crystal Pile_3: 9169945729267236908
+      Sparkling Diamond Crystal Pile_4: 8217956869189040780
+      Sparkling Diamond Crystal Pile_5: 1143575661003926593
+      Sparkling Diamond Crystal Pile_6: -1855856445442006337
+      Sparkling Diamond Crystal Pile_7: 5260810896589593971
+      Sparkling Diamond Crystal Pile_8: 2659030579307920351
+      Sparkling Diamond Crystal Pile_9: 7336706674852185005
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

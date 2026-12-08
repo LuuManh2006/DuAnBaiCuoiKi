@@ -1,0 +1,695 @@
+fileFormatVersion: 2
+guid: de7504432ede1e84eadb87edcb01a6df
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 6112951621940264101
+    second: Fantasy Helmet Rarity Grid_0
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Fantasy Helmet Rarity Grid_0
+      rect:
+        serializedVersion: 2
+        x: 62
+        y: 829
+        width: 199
+        height: 177
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5acb5e2cc1195d450800000000000000
+      internalID: 6112951621940264101
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fantasy Helmet Rarity Grid_1
+      rect:
+        serializedVersion: 2
+        x: 51
+        y: 635
+        width: 221
+        height: 181
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8fc79447abc82bc46935db332287916a
+      internalID: 998754078
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fantasy Helmet Rarity Grid_2
+      rect:
+        serializedVersion: 2
+        x: 43
+        y: 449
+        width: 240
+        height: 181
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b5b8956e5c88a9d49966d7ffd19df295
+      internalID: -1921900910
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fantasy Helmet Rarity Grid_3
+      rect:
+        serializedVersion: 2
+        x: 38
+        y: 258
+        width: 241
+        height: 188
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5ac2869ab054ebf4998a7e1c7b8d0fe0
+      internalID: 3542536
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fantasy Helmet Rarity Grid_4
+      rect:
+        serializedVersion: 2
+        x: 35
+        y: 22
+        width: 245
+        height: 228
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4cf9a2eeb62da054292c95bdf59a0078
+      internalID: -1480876846
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fantasy Helmet Rarity Grid_5
+      rect:
+        serializedVersion: 2
+        x: 342
+        y: 18
+        width: 235
+        height: 234
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0b682b9d27df674449411c07c49667a1
+      internalID: -18472710
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fantasy Helmet Rarity Grid_6
+      rect:
+        serializedVersion: 2
+        x: 350
+        y: 256
+        width: 220
+        height: 189
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9b460d8ffee38574689f326b16f6b71a
+      internalID: 2125160277
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fantasy Helmet Rarity Grid_7
+      rect:
+        serializedVersion: 2
+        x: 347
+        y: 447
+        width: 238
+        height: 183
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 33611e9636a55b244839f07438164384
+      internalID: 702938211
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fantasy Helmet Rarity Grid_8
+      rect:
+        serializedVersion: 2
+        x: 348
+        y: 633
+        width: 225
+        height: 182
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: cc2402395db116443b639a3392247c83
+      internalID: 1867694119
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fantasy Helmet Rarity Grid_9
+      rect:
+        serializedVersion: 2
+        x: 357
+        y: 828
+        width: 188
+        height: 185
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6ba09f625bbe8a745a8bbac7ed6e1234
+      internalID: -1766410756
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fantasy Helmet Rarity Grid_10
+      rect:
+        serializedVersion: 2
+        x: 677
+        y: 825
+        width: 184
+        height: 185
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4f2046c6e9ee0da468e195b2ac332540
+      internalID: -1720824722
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fantasy Helmet Rarity Grid_11
+      rect:
+        serializedVersion: 2
+        x: 661
+        y: 635
+        width: 223
+        height: 178
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4dd12ce01150cf04c8173fd4aca2c0b7
+      internalID: -2133363853
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fantasy Helmet Rarity Grid_12
+      rect:
+        serializedVersion: 2
+        x: 656
+        y: 448
+        width: 230
+        height: 181
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ad38a967050c6b3438599a1102786041
+      internalID: 92869029
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fantasy Helmet Rarity Grid_13
+      rect:
+        serializedVersion: 2
+        x: 653
+        y: 256
+        width: 231
+        height: 185
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3582be789d3549741893d89771844f87
+      internalID: 161848252
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fantasy Helmet Rarity Grid_14
+      rect:
+        serializedVersion: 2
+        x: 651
+        y: 19
+        width: 241
+        height: 227
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5e604d9acf5b91941847a67cfec0ce1e
+      internalID: 623783991
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fantasy Helmet Rarity Grid_15
+      rect:
+        serializedVersion: 2
+        x: 956
+        y: 20
+        width: 236
+        height: 232
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c4e5703abc5df004ea71849f9b1c1b4a
+      internalID: 1279237240
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fantasy Helmet Rarity Grid_16
+      rect:
+        serializedVersion: 2
+        x: 1251
+        y: 24
+        width: 255
+        height: 228
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ea046fc4dc2c2674382e6aec2f4bf81d
+      internalID: 2111500382
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fantasy Helmet Rarity Grid_17
+      rect:
+        serializedVersion: 2
+        x: 1260
+        y: 253
+        width: 239
+        height: 188
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4037fa0a5b6eb27498dc2f9faa0ec11f
+      internalID: 1084141086
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fantasy Helmet Rarity Grid_18
+      rect:
+        serializedVersion: 2
+        x: 970
+        y: 253
+        width: 224
+        height: 191
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2f416beed4dcb7e4696128166895a042
+      internalID: -339909393
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fantasy Helmet Rarity Grid_19
+      rect:
+        serializedVersion: 2
+        x: 1264
+        y: 443
+        width: 237
+        height: 192
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 226572cfbc84e8d40a5627823cc717d4
+      internalID: 1690319802
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fantasy Helmet Rarity Grid_20
+      rect:
+        serializedVersion: 2
+        x: 968
+        y: 449
+        width: 230
+        height: 186
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ff695afcf4679ed438b4b5a5d8ede15a
+      internalID: -977616306
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fantasy Helmet Rarity Grid_21
+      rect:
+        serializedVersion: 2
+        x: 969
+        y: 635
+        width: 227
+        height: 184
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0af0658aa9b437c468617eb9e0a9aff1
+      internalID: -706342294
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fantasy Helmet Rarity Grid_22
+      rect:
+        serializedVersion: 2
+        x: 1281
+        y: 635
+        width: 205
+        height: 178
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8d6ac55604080d04f9aac0e9197358e5
+      internalID: -512660470
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fantasy Helmet Rarity Grid_23
+      rect:
+        serializedVersion: 2
+        x: 1284
+        y: 827
+        width: 184
+        height: 177
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 87a882d8222e84544b3cbf391e925d9e
+      internalID: -974016145
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fantasy Helmet Rarity Grid_24
+      rect:
+        serializedVersion: 2
+        x: 976
+        y: 825
+        width: 201
+        height: 182
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4cf74188b3d0d924584c6d9b4ab6f72a
+      internalID: -65256342
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: e8c05a6142320e047993320e8ec53530
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Fantasy Helmet Rarity Grid_0: 6112951621940264101
+      Fantasy Helmet Rarity Grid_1: 998754078
+      Fantasy Helmet Rarity Grid_10: -1720824722
+      Fantasy Helmet Rarity Grid_11: -2133363853
+      Fantasy Helmet Rarity Grid_12: 92869029
+      Fantasy Helmet Rarity Grid_13: 161848252
+      Fantasy Helmet Rarity Grid_14: 623783991
+      Fantasy Helmet Rarity Grid_15: 1279237240
+      Fantasy Helmet Rarity Grid_16: 2111500382
+      Fantasy Helmet Rarity Grid_17: 1084141086
+      Fantasy Helmet Rarity Grid_18: -339909393
+      Fantasy Helmet Rarity Grid_19: 1690319802
+      Fantasy Helmet Rarity Grid_2: -1921900910
+      Fantasy Helmet Rarity Grid_20: -977616306
+      Fantasy Helmet Rarity Grid_21: -706342294
+      Fantasy Helmet Rarity Grid_22: -512660470
+      Fantasy Helmet Rarity Grid_23: -974016145
+      Fantasy Helmet Rarity Grid_24: -65256342
+      Fantasy Helmet Rarity Grid_3: 3542536
+      Fantasy Helmet Rarity Grid_4: -1480876846
+      Fantasy Helmet Rarity Grid_5: -18472710
+      Fantasy Helmet Rarity Grid_6: 2125160277
+      Fantasy Helmet Rarity Grid_7: 702938211
+      Fantasy Helmet Rarity Grid_8: 1867694119
+      Fantasy Helmet Rarity Grid_9: -1766410756
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

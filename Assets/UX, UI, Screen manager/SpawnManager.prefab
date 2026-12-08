@@ -1,0 +1,183 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1 &4802079945159756724
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 8803633812590685059}
+  - component: {fileID: 8431394976472611824}
+  - component: {fileID: 6434376922535943905}
+  m_Layer: 0
+  m_Name: SpawnManager
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &8803633812590685059
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 4802079945159756724}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 975.95496, y: 445.42853, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 0}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &8431394976472611824
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 4802079945159756724}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 5fa5392f8385ed24aaf3fbae86c2acf5, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::SpawnManager1
+  enableNormalEnemySpawn: 1
+  enableMeteor: 1
+  enableLightning: 0
+  enablePortal: 0
+  prefabsEnemy:
+  - {fileID: 6398559519707642189, guid: c131d9558e8f30544a66f120e5bc33ef, type: 3}
+  - {fileID: 2555262312824204312, guid: 77daebf66fe5c52419faa69ae736e58a, type: 3}
+  - {fileID: 5237999106966729452, guid: 9660c90ca888dbb4aa288a6f2ada01a4, type: 3}
+  - {fileID: 3709404108915067634, guid: 2bd258eb864fb384c8b1d121dc5aaeb7, type: 3}
+  - {fileID: 3520432900377663576, guid: c07eff96653c0534c9d1c057a6cdcefd, type: 3}
+  - {fileID: 2413489274347963315, guid: 9fe9adab700825e43b656c830dd4ec13, type: 3}
+  - {fileID: 4398002378035374543, guid: 34ef174e44d97b94f8138f3a124fe65f, type: 3}
+  - {fileID: 1767795177280192593, guid: a4afa426b72b6224693bfecf49322d23, type: 3}
+  meteorSound: {fileID: 8300000, guid: 55f0ac192e700a44c8d51bb3408c361c, type: 3}
+  lightningSound: {fileID: 8300000, guid: a4c53a64af9f09349a1cb053c594acac, type: 3}
+  portalSound: {fileID: 8300000, guid: 4dc7b6063815f7340b92861409e3f4a9, type: 3}
+  RightX: -29
+  LeftX: -53
+  Y: 2
+  Z: 0
+  waveSound: {fileID: 8300000, guid: 76adc3bada8ddff4bbd042635fed2f7d, type: 3}
+  meteorPrefab: {fileID: 115116, guid: 402cfc0892ef54047b74d53d5a560238, type: 3}
+  meteorInterval: 5
+  meteorSpeed: 8
+  meteorAngle: 60
+  meteorSpawnHeight: 8
+  meteorRotationOffset: 0
+  lightningPrefab: {fileID: 167788, guid: 76d4aad90bac27a4588a3efc2f93d6f2, type: 3}
+  lightningInterval: 5
+  lightningCount: 5
+  lightningY: 0
+  lightningZ: 0
+  lightningMinSpacing: 2
+  portalPrefab: {fileID: 171086, guid: 6749a1da7a6538e4bae6c320db525d94, type: 3}
+  portalSpawnPoint: {fileID: 0}
+  portalInterval: 20
+  portalEnemyCount: 8
+  portalEnemySpawnInterval: 1
+  portalEnemySpawnRadius: 1.5
+--- !u!82 &6434376922535943905
+AudioSource:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 4802079945159756724}
+  m_Enabled: 1
+  serializedVersion: 4
+  OutputAudioMixerGroup: {fileID: 6845005261674730923, guid: 942a50a982f63064e9894e331aeb2138, type: 2}
+  m_audioClip: {fileID: 0}
+  m_Resource: {fileID: 0}
+  m_PlayOnAwake: 1
+  m_Volume: 1
+  m_Pitch: 1
+  Loop: 0
+  Mute: 0
+  Spatialize: 0
+  SpatializePostEffects: 0
+  Priority: 128
+  DopplerLevel: 1
+  MinDistance: 1
+  MaxDistance: 500
+  Pan2D: 0
+  rolloffMode: 0
+  BypassEffects: 0
+  BypassListenerEffects: 0
+  BypassReverbZones: 0
+  rolloffCustomCurve:
+    serializedVersion: 2
+    m_Curve:
+    - serializedVersion: 3
+      time: 0
+      value: 1
+      inSlope: 0
+      outSlope: 0
+      tangentMode: 0
+      weightedMode: 0
+      inWeight: 0.33333334
+      outWeight: 0.33333334
+    - serializedVersion: 3
+      time: 1
+      value: 0
+      inSlope: 0
+      outSlope: 0
+      tangentMode: 0
+      weightedMode: 0
+      inWeight: 0.33333334
+      outWeight: 0.33333334
+    m_PreInfinity: 2
+    m_PostInfinity: 2
+    m_RotationOrder: 4
+  panLevelCustomCurve:
+    serializedVersion: 2
+    m_Curve:
+    - serializedVersion: 3
+      time: 0
+      value: 0
+      inSlope: 0
+      outSlope: 0
+      tangentMode: 0
+      weightedMode: 0
+      inWeight: 0.33333334
+      outWeight: 0.33333334
+    m_PreInfinity: 2
+    m_PostInfinity: 2
+    m_RotationOrder: 4
+  spreadCustomCurve:
+    serializedVersion: 2
+    m_Curve:
+    - serializedVersion: 3
+      time: 0
+      value: 0
+      inSlope: 0
+      outSlope: 0
+      tangentMode: 0
+      weightedMode: 0
+      inWeight: 0.33333334
+      outWeight: 0.33333334
+    m_PreInfinity: 2
+    m_PostInfinity: 2
+    m_RotationOrder: 4
+  reverbZoneMixCustomCurve:
+    serializedVersion: 2
+    m_Curve:
+    - serializedVersion: 3
+      time: 0
+      value: 1
+      inSlope: 0
+      outSlope: 0
+      tangentMode: 0
+      weightedMode: 0
+      inWeight: 0.33333334
+      outWeight: 0.33333334
+    m_PreInfinity: 2
+    m_PostInfinity: 2
+    m_RotationOrder: 4

@@ -1,0 +1,701 @@
+fileFormatVersion: 2
+guid: 14b3deaf1db3a70409a6e63a90921ab6
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -8783706632452473859
+    second: Fantasy Sword Rarity Grid_0
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Fantasy Sword Rarity Grid_6
+      rect:
+        serializedVersion: 2
+        x: 93
+        y: 830
+        width: 195
+        height: 176
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3bd4ccd0dda18944f8efa6f1e5662e50
+      internalID: -1135482569
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fantasy Sword Rarity Grid_7
+      rect:
+        serializedVersion: 2
+        x: 408
+        y: 839
+        width: 178
+        height: 167
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 98d4074810875be4cb48fcf060ce27a2
+      internalID: -930409346
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fantasy Sword Rarity Grid_8
+      rect:
+        serializedVersion: 2
+        x: 703
+        y: 840
+        width: 182
+        height: 165
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b1fe841df267c684eb7a78cc49cf3ef3
+      internalID: 1375622562
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fantasy Sword Rarity Grid_9
+      rect:
+        serializedVersion: 2
+        x: 1000
+        y: 835
+        width: 183
+        height: 172
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ed929e0fb46ecf44ea23b7220b35251b
+      internalID: 700874219
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fantasy Sword Rarity Grid_10
+      rect:
+        serializedVersion: 2
+        x: 1306
+        y: 838
+        width: 178
+        height: 167
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 781ce948e885e43479789bb9b3efe12d
+      internalID: -460687307
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fantasy Sword Rarity Grid_11
+      rect:
+        serializedVersion: 2
+        x: 95
+        y: 642
+        width: 180
+        height: 159
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3f038b821a0777a43b734e28bfa93299
+      internalID: 32368274
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fantasy Sword Rarity Grid_12
+      rect:
+        serializedVersion: 2
+        x: 404
+        y: 640
+        width: 181
+        height: 167
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9c4be6a3a1a82f04386e3f58bfa2585d
+      internalID: 953268123
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fantasy Sword Rarity Grid_13
+      rect:
+        serializedVersion: 2
+        x: 704
+        y: 643
+        width: 184
+        height: 170
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 58f60b617697b1f4c974ea5bbe9dd3e9
+      internalID: 1008764961
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fantasy Sword Rarity Grid_14
+      rect:
+        serializedVersion: 2
+        x: 1001
+        y: 642
+        width: 181
+        height: 167
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: cfe66685476fc204b8c695f441c5028c
+      internalID: -1057660381
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fantasy Sword Rarity Grid_15
+      rect:
+        serializedVersion: 2
+        x: 1300
+        y: 642
+        width: 175
+        height: 165
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: fbfe971736cb6db428c69f7c9076a7fa
+      internalID: -771836317
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fantasy Sword Rarity Grid_16
+      rect:
+        serializedVersion: 2
+        x: 93
+        y: 456
+        width: 183
+        height: 164
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ca9b784ccc9c33b4cb9a4114104b93f2
+      internalID: -1789384547
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fantasy Sword Rarity Grid_17
+      rect:
+        serializedVersion: 2
+        x: 405
+        y: 455
+        width: 181
+        height: 165
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c2b4583d03c8ff841bef6ae3e8ce628f
+      internalID: 1555105863
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fantasy Sword Rarity Grid_18
+      rect:
+        serializedVersion: 2
+        x: 702
+        y: 456
+        width: 182
+        height: 164
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6010e8df3f4bc0545bde328c3c4a5a0a
+      internalID: -237227905
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fantasy Sword Rarity Grid_19
+      rect:
+        serializedVersion: 2
+        x: 999
+        y: 455
+        width: 179
+        height: 165
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 07370cb53f79c27449b21a26ad14bd5e
+      internalID: 344941197
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fantasy Sword Rarity Grid_20
+      rect:
+        serializedVersion: 2
+        x: 1297
+        y: 454
+        width: 181
+        height: 172
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6e599109924385c469f07dee67f7b51c
+      internalID: -1733007969
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fantasy Sword Rarity Grid_21
+      rect:
+        serializedVersion: 2
+        x: 1285
+        y: 252
+        width: 210
+        height: 193
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d944ba51c304b3d4f93102585957f5f9
+      internalID: 310743955
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fantasy Sword Rarity Grid_22
+      rect:
+        serializedVersion: 2
+        x: 994
+        y: 257
+        width: 182
+        height: 184
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 510a31d467cc8d84e9af98865c8b1d45
+      internalID: -1691963612
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fantasy Sword Rarity Grid_23
+      rect:
+        serializedVersion: 2
+        x: 699
+        y: 257
+        width: 185
+        height: 181
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b79342e61bca58043990a6f3f580e650
+      internalID: 1240030782
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fantasy Sword Rarity Grid_24
+      rect:
+        serializedVersion: 2
+        x: 399
+        y: 258
+        width: 190
+        height: 176
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0bdf082cf8fd1254ea060b48629ef99a
+      internalID: 1662018335
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fantasy Sword Rarity Grid_25
+      rect:
+        serializedVersion: 2
+        x: 92
+        y: 259
+        width: 184
+        height: 177
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4de10c9f0a64e1d47a13e2f710d141c3
+      internalID: 498008726
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fantasy Sword Rarity Grid_26
+      rect:
+        serializedVersion: 2
+        x: 75
+        y: 44
+        width: 215
+        height: 207
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 20d870c6b8d23764785fea2bef0ed9fb
+      internalID: -73391252
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fantasy Sword Rarity Grid_27
+      rect:
+        serializedVersion: 2
+        x: 386
+        y: 43
+        width: 212
+        height: 206
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9a3a1e32dcfeecd469740dcb4019df7f
+      internalID: -1200571246
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fantasy Sword Rarity Grid_28
+      rect:
+        serializedVersion: 2
+        x: 686
+        y: 40
+        width: 207
+        height: 205
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ac7f60b2d819f75499807f77b1df659c
+      internalID: 603209161
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fantasy Sword Rarity Grid_29
+      rect:
+        serializedVersion: 2
+        x: 977
+        y: 34
+        width: 209
+        height: 216
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 474e14e5dc87ec0418ec70e0705c32f5
+      internalID: -2085491197
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fantasy Sword Rarity Grid_30
+      rect:
+        serializedVersion: 2
+        x: 1276
+        y: 34
+        width: 217
+        height: 215
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1f2c850763e86204997b9ff5ef0b7ee1
+      internalID: -2058180128
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: f6429cac095c3354882a7caa7623fc15
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Fantasy Sword Rarity Grid_0: -8783706632452473859
+      Fantasy Sword Rarity Grid_1: -1767957777
+      Fantasy Sword Rarity Grid_10: -460687307
+      Fantasy Sword Rarity Grid_11: 32368274
+      Fantasy Sword Rarity Grid_12: 953268123
+      Fantasy Sword Rarity Grid_13: 1008764961
+      Fantasy Sword Rarity Grid_14: -1057660381
+      Fantasy Sword Rarity Grid_15: -771836317
+      Fantasy Sword Rarity Grid_16: -1789384547
+      Fantasy Sword Rarity Grid_17: 1555105863
+      Fantasy Sword Rarity Grid_18: -237227905
+      Fantasy Sword Rarity Grid_19: 344941197
+      Fantasy Sword Rarity Grid_2: -4168337
+      Fantasy Sword Rarity Grid_20: -1733007969
+      Fantasy Sword Rarity Grid_21: 310743955
+      Fantasy Sword Rarity Grid_22: -1691963612
+      Fantasy Sword Rarity Grid_23: 1240030782
+      Fantasy Sword Rarity Grid_24: 1662018335
+      Fantasy Sword Rarity Grid_25: 498008726
+      Fantasy Sword Rarity Grid_26: -73391252
+      Fantasy Sword Rarity Grid_27: -1200571246
+      Fantasy Sword Rarity Grid_28: 603209161
+      Fantasy Sword Rarity Grid_29: -2085491197
+      Fantasy Sword Rarity Grid_3: -1108997215
+      Fantasy Sword Rarity Grid_30: -2058180128
+      Fantasy Sword Rarity Grid_4: 333055387
+      Fantasy Sword Rarity Grid_5: -914051109
+      Fantasy Sword Rarity Grid_6: -1135482569
+      Fantasy Sword Rarity Grid_7: -930409346
+      Fantasy Sword Rarity Grid_8: 1375622562
+      Fantasy Sword Rarity Grid_9: 700874219
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

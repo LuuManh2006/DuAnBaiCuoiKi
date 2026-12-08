@@ -1,0 +1,695 @@
+fileFormatVersion: 2
+guid: bc0f45a1ddee37b4492c3fdefd8e3cbd
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -6035774288472850814
+    second: Fantasy Greaves Rarity Grid_0
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Fantasy Greaves Rarity Grid_0
+      rect:
+        serializedVersion: 2
+        x: 77
+        y: 817
+        width: 180
+        height: 191
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 28eb327734f9c3ca0800000000000000
+      internalID: -6035774288472850814
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fantasy Greaves Rarity Grid_1
+      rect:
+        serializedVersion: 2
+        x: 375
+        y: 815
+        width: 172
+        height: 193
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 75f1ca49269d5104ba66bd304652faf8
+      internalID: 829622050
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fantasy Greaves Rarity Grid_2
+      rect:
+        serializedVersion: 2
+        x: 681
+        y: 813
+        width: 176
+        height: 192
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3463855cb0b6e704a82bdad5deea2b79
+      internalID: -747930349
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fantasy Greaves Rarity Grid_3
+      rect:
+        serializedVersion: 2
+        x: 681
+        y: 626
+        width: 180
+        height: 182
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b1c3045d60be15748ad2c427ef2243af
+      internalID: 1265854007
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fantasy Greaves Rarity Grid_4
+      rect:
+        serializedVersion: 2
+        x: 376
+        y: 625
+        width: 174
+        height: 176
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: fe13aefac7131b840b454bdd9df73505
+      internalID: -1670473890
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fantasy Greaves Rarity Grid_5
+      rect:
+        serializedVersion: 2
+        x: 72
+        y: 627
+        width: 187
+        height: 172
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: dfe1d6da38300ae48abd182add4b0887
+      internalID: -1961298769
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fantasy Greaves Rarity Grid_6
+      rect:
+        serializedVersion: 2
+        x: 67
+        y: 434
+        width: 194
+        height: 182
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f0199cc1c6e8ca54e801c723d6d9b056
+      internalID: 325097060
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fantasy Greaves Rarity Grid_7
+      rect:
+        serializedVersion: 2
+        x: 369
+        y: 435
+        width: 192
+        height: 182
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f703aa6cd253b22459fc7dc25106c0eb
+      internalID: 13699362
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fantasy Greaves Rarity Grid_8
+      rect:
+        serializedVersion: 2
+        x: 668
+        y: 435
+        width: 203
+        height: 187
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7a9a8471d5e279046955c82b6a12e6a1
+      internalID: 50837054
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fantasy Greaves Rarity Grid_9
+      rect:
+        serializedVersion: 2
+        x: 678
+        y: 236
+        width: 187
+        height: 195
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 382c78d22f353e64d8d3de4f8e20bc04
+      internalID: 188105924
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fantasy Greaves Rarity Grid_10
+      rect:
+        serializedVersion: 2
+        x: 372
+        y: 237
+        width: 186
+        height: 193
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 835353edc6b5c664abba6066bcd88aff
+      internalID: -1603063603
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fantasy Greaves Rarity Grid_11
+      rect:
+        serializedVersion: 2
+        x: 73
+        y: 238
+        width: 191
+        height: 188
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 97a2c772f38fdaf45a0e47e49af53c0d
+      internalID: -47889374
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fantasy Greaves Rarity Grid_12
+      rect:
+        serializedVersion: 2
+        x: 668
+        y: 20
+        width: 204
+        height: 211
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 47c60352c9e8eac47bb8b719c08c50d9
+      internalID: -699153553
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fantasy Greaves Rarity Grid_13
+      rect:
+        serializedVersion: 2
+        x: 368
+        y: 22
+        width: 197
+        height: 210
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: cded30cd1f6bf9b418292263a748674d
+      internalID: 503610274
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fantasy Greaves Rarity Grid_14
+      rect:
+        serializedVersion: 2
+        x: 57
+        y: 21
+        width: 214
+        height: 210
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7e921f97c9ecd2b4a9fd1bb2eb64f0e1
+      internalID: -90712877
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fantasy Greaves Rarity Grid_15
+      rect:
+        serializedVersion: 2
+        x: 1290
+        y: 817
+        width: 181
+        height: 197
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 492b8f8738872984b819a82a549aa6ca
+      internalID: -1212516011
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fantasy Greaves Rarity Grid_16
+      rect:
+        serializedVersion: 2
+        x: 993
+        y: 815
+        width: 176
+        height: 194
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7ad0ccdfa9e521f4796789c882ccd57f
+      internalID: 1472990362
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fantasy Greaves Rarity Grid_17
+      rect:
+        serializedVersion: 2
+        x: 980
+        y: 626
+        width: 199
+        height: 180
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3a3b0126206c4544983f91e644fdd0c7
+      internalID: -1155656148
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fantasy Greaves Rarity Grid_18
+      rect:
+        serializedVersion: 2
+        x: 1290
+        y: 624
+        width: 186
+        height: 181
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 01389d7fb8d7f864d94f68e90cd0377e
+      internalID: 1428311386
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fantasy Greaves Rarity Grid_19
+      rect:
+        serializedVersion: 2
+        x: 981
+        y: 437
+        width: 198
+        height: 183
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ec7176b980baafb4aa9695ddc9d14b51
+      internalID: 1453489344
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fantasy Greaves Rarity Grid_20
+      rect:
+        serializedVersion: 2
+        x: 1287
+        y: 432
+        width: 190
+        height: 187
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f3e3b8bc3507290458544f267e224814
+      internalID: -1039890234
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fantasy Greaves Rarity Grid_21
+      rect:
+        serializedVersion: 2
+        x: 1285
+        y: 237
+        width: 198
+        height: 193
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2f71026c98b0b0943af38a397e86e508
+      internalID: -2041343213
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fantasy Greaves Rarity Grid_22
+      rect:
+        serializedVersion: 2
+        x: 986
+        y: 235
+        width: 191
+        height: 194
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3324a94528396364aa1fb2256861b0ac
+      internalID: 1723154297
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fantasy Greaves Rarity Grid_23
+      rect:
+        serializedVersion: 2
+        x: 983
+        y: 20
+        width: 199
+        height: 210
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9d017d113e17ea04ca3b679509e976f0
+      internalID: -694866166
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fantasy Greaves Rarity Grid_24
+      rect:
+        serializedVersion: 2
+        x: 1282
+        y: 21
+        width: 205
+        height: 213
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: bc0c3c6b82588d6409f0c4c7f190a24b
+      internalID: 2088463920
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: dd832de16c112ca4bb0de525e3464110
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Fantasy Greaves Rarity Grid_0: -6035774288472850814
+      Fantasy Greaves Rarity Grid_1: 829622050
+      Fantasy Greaves Rarity Grid_10: -1603063603
+      Fantasy Greaves Rarity Grid_11: -47889374
+      Fantasy Greaves Rarity Grid_12: -699153553
+      Fantasy Greaves Rarity Grid_13: 503610274
+      Fantasy Greaves Rarity Grid_14: -90712877
+      Fantasy Greaves Rarity Grid_15: -1212516011
+      Fantasy Greaves Rarity Grid_16: 1472990362
+      Fantasy Greaves Rarity Grid_17: -1155656148
+      Fantasy Greaves Rarity Grid_18: 1428311386
+      Fantasy Greaves Rarity Grid_19: 1453489344
+      Fantasy Greaves Rarity Grid_2: -747930349
+      Fantasy Greaves Rarity Grid_20: -1039890234
+      Fantasy Greaves Rarity Grid_21: -2041343213
+      Fantasy Greaves Rarity Grid_22: 1723154297
+      Fantasy Greaves Rarity Grid_23: -694866166
+      Fantasy Greaves Rarity Grid_24: 2088463920
+      Fantasy Greaves Rarity Grid_3: 1265854007
+      Fantasy Greaves Rarity Grid_4: -1670473890
+      Fantasy Greaves Rarity Grid_5: -1961298769
+      Fantasy Greaves Rarity Grid_6: 325097060
+      Fantasy Greaves Rarity Grid_7: 13699362
+      Fantasy Greaves Rarity Grid_8: 50837054
+      Fantasy Greaves Rarity Grid_9: 188105924
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

@@ -1,0 +1,24 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 8e8c7da726a7ef64392043131cc6b47d, type: 3}
+  m_Name: New Equipment 1
+  m_EditorClassIdentifier: Assembly-CSharp::EquipmentData
+  equipmentID: khienlegendary2
+  equipmentName: Divine Phoenix Shield
+  icon: {fileID: 1219876570, guid: e2d9fbae7340d4247a3599861555678f, type: 3}
+  equipmentType: 3
+  rarity: 3
+  description: 
+  bonusATK: 0
+  bonusHP: 15000
+  bonusDEF: 500
+  bonusCritRate: 0

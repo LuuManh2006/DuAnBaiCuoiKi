@@ -1,0 +1,24 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 8e8c7da726a7ef64392043131cc6b47d, type: 3}
+  m_Name: New Equipment 1
+  m_EditorClassIdentifier: Assembly-CSharp::EquipmentData
+  equipmentID: chanlegendary2
+  equipmentName: Divine Phoenix Greaves
+  icon: {fileID: -1603063603, guid: bc0f45a1ddee37b4492c3fdefd8e3cbd, type: 3}
+  equipmentType: 2
+  rarity: 3
+  description: 
+  bonusATK: 110
+  bonusHP: 13000
+  bonusDEF: 0
+  bonusCritRate: 0

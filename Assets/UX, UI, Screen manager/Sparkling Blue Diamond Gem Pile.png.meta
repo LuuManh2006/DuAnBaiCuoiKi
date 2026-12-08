@@ -1,0 +1,767 @@
+fileFormatVersion: 2
+guid: 008788f73ac331a4b9ba9e6b91957627
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 1580790130810108813
+    second: Sparkling Blue Diamond Gem Pile_0
+  - first:
+      213: 5722386510214724411
+    second: Sparkling Blue Diamond Gem Pile_1
+  - first:
+      213: 7239965218746224675
+    second: Sparkling Blue Diamond Gem Pile_2
+  - first:
+      213: 562766421954653640
+    second: Sparkling Blue Diamond Gem Pile_3
+  - first:
+      213: 1096310206080583794
+    second: Sparkling Blue Diamond Gem Pile_4
+  - first:
+      213: -2237676205980337597
+    second: Sparkling Blue Diamond Gem Pile_5
+  - first:
+      213: 2011441196389701172
+    second: Sparkling Blue Diamond Gem Pile_6
+  - first:
+      213: 8326904312178731889
+    second: Sparkling Blue Diamond Gem Pile_7
+  - first:
+      213: 5173535647587533512
+    second: Sparkling Blue Diamond Gem Pile_8
+  - first:
+      213: 3518819103264487400
+    second: Sparkling Blue Diamond Gem Pile_9
+  - first:
+      213: -682588428347833025
+    second: Sparkling Blue Diamond Gem Pile_10
+  - first:
+      213: -8728215166460731879
+    second: Sparkling Blue Diamond Gem Pile_11
+  - first:
+      213: -3633635343137605501
+    second: Sparkling Blue Diamond Gem Pile_12
+  - first:
+      213: -4714272799693680439
+    second: Sparkling Blue Diamond Gem Pile_13
+  - first:
+      213: 861802588506785515
+    second: Sparkling Blue Diamond Gem Pile_14
+  - first:
+      213: 5955596011461967436
+    second: Sparkling Blue Diamond Gem Pile_15
+  - first:
+      213: 2989126070109691832
+    second: Sparkling Blue Diamond Gem Pile_16
+  - first:
+      213: 9073072163364617343
+    second: Sparkling Blue Diamond Gem Pile_17
+  - first:
+      213: -7526574149547029522
+    second: Sparkling Blue Diamond Gem Pile_18
+  - first:
+      213: -2974406359229334329
+    second: Sparkling Blue Diamond Gem Pile_19
+  - first:
+      213: 1006524119833852118
+    second: Sparkling Blue Diamond Gem Pile_20
+  - first:
+      213: 837275294768161275
+    second: Sparkling Blue Diamond Gem Pile_21
+  - first:
+      213: 1507723101425388308
+    second: Sparkling Blue Diamond Gem Pile_22
+  - first:
+      213: 1549516139201043657
+    second: Sparkling Blue Diamond Gem Pile_23
+  - first:
+      213: -3884622110773034298
+    second: Sparkling Blue Diamond Gem Pile_24
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 1
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Sparkling Blue Diamond Gem Pile_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 1507
+        height: 1008
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d8b3163af3810f510800000000000000
+      internalID: 1580790130810108813
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sparkling Blue Diamond Gem Pile_1
+      rect:
+        serializedVersion: 2
+        x: 816
+        y: 987
+        width: 21
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b3bf5d866300a6f40800000000000000
+      internalID: 5722386510214724411
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sparkling Blue Diamond Gem Pile_2
+      rect:
+        serializedVersion: 2
+        x: 1388
+        y: 623
+        width: 19
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3205d89e106897460800000000000000
+      internalID: 7239965218746224675
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sparkling Blue Diamond Gem Pile_3
+      rect:
+        serializedVersion: 2
+        x: 1412
+        y: 591
+        width: 27
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8cdef1044195fc700800000000000000
+      internalID: 562766421954653640
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sparkling Blue Diamond Gem Pile_4
+      rect:
+        serializedVersion: 2
+        x: 1438
+        y: 598
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 278811de250e63f00800000000000000
+      internalID: 1096310206080583794
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sparkling Blue Diamond Gem Pile_5
+      rect:
+        serializedVersion: 2
+        x: 40
+        y: 559
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 34ab23ca85d22f0e0800000000000000
+      internalID: -2237676205980337597
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sparkling Blue Diamond Gem Pile_6
+      rect:
+        serializedVersion: 2
+        x: 1440
+        y: 545
+        width: 17
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 436156d6c131aeb10800000000000000
+      internalID: 2011441196389701172
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sparkling Blue Diamond Gem Pile_7
+      rect:
+        serializedVersion: 2
+        x: 1406
+        y: 529
+        width: 9
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 17be416aa5b1f8370800000000000000
+      internalID: 8326904312178731889
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sparkling Blue Diamond Gem Pile_8
+      rect:
+        serializedVersion: 2
+        x: 1456
+        y: 543
+        width: 7
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8c2864bc2471cc740800000000000000
+      internalID: 5173535647587533512
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sparkling Blue Diamond Gem Pile_9
+      rect:
+        serializedVersion: 2
+        x: 1462
+        y: 543
+        width: 9
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8e730f6b45b55d030800000000000000
+      internalID: 3518819103264487400
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sparkling Blue Diamond Gem Pile_10
+      rect:
+        serializedVersion: 2
+        x: 1458
+        y: 479
+        width: 15
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f350980e075f686f0800000000000000
+      internalID: -682588428347833025
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sparkling Blue Diamond Gem Pile_11
+      rect:
+        serializedVersion: 2
+        x: 70
+        y: 262
+        width: 9
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 91e5ee7dc862fd680800000000000000
+      internalID: -8728215166460731879
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sparkling Blue Diamond Gem Pile_12
+      rect:
+        serializedVersion: 2
+        x: 78
+        y: 237
+        width: 23
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3887af048ebb29dc0800000000000000
+      internalID: -3633635343137605501
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sparkling Blue Diamond Gem Pile_13
+      rect:
+        serializedVersion: 2
+        x: 1476
+        y: 231
+        width: 49
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9c0d8ffadd9839eb0800000000000000
+      internalID: -4714272799693680439
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sparkling Blue Diamond Gem Pile_14
+      rect:
+        serializedVersion: 2
+        x: 1448
+        y: 245
+        width: 7
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: be6857263ecb5fb00800000000000000
+      internalID: 861802588506785515
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sparkling Blue Diamond Gem Pile_15
+      rect:
+        serializedVersion: 2
+        x: 103
+        y: 205
+        width: 24
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c4e7ce0b40786a250800000000000000
+      internalID: 5955596011461967436
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sparkling Blue Diamond Gem Pile_16
+      rect:
+        serializedVersion: 2
+        x: 1398
+        y: 166
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8bf5fbdd2528b7920800000000000000
+      internalID: 2989126070109691832
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sparkling Blue Diamond Gem Pile_17
+      rect:
+        serializedVersion: 2
+        x: 1416
+        y: 151
+        width: 23
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f7c35d6bf070aed70800000000000000
+      internalID: 9073072163364617343
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sparkling Blue Diamond Gem Pile_18
+      rect:
+        serializedVersion: 2
+        x: 1432
+        y: 145
+        width: 7
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eeb8c9040bc3c8790800000000000000
+      internalID: -7526574149547029522
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sparkling Blue Diamond Gem Pile_19
+      rect:
+        serializedVersion: 2
+        x: 286
+        y: 50
+        width: 29
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7ccf874ec29c8b6d0800000000000000
+      internalID: -2974406359229334329
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sparkling Blue Diamond Gem Pile_20
+      rect:
+        serializedVersion: 2
+        x: 1216
+        y: 31
+        width: 55
+        height: 51
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6d83f8caa54e7fd00800000000000000
+      internalID: 1006524119833852118
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sparkling Blue Diamond Gem Pile_21
+      rect:
+        serializedVersion: 2
+        x: 1342
+        y: 71
+        width: 9
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bf1eddbc1799e9b00800000000000000
+      internalID: 837275294768161275
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sparkling Blue Diamond Gem Pile_22
+      rect:
+        serializedVersion: 2
+        x: 1304
+        y: 53
+        width: 15
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 41b4c182c228ce410800000000000000
+      internalID: 1507723101425388308
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sparkling Blue Diamond Gem Pile_23
+      rect:
+        serializedVersion: 2
+        x: 319
+        y: 31
+        width: 8
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9cc10da08bcf08510800000000000000
+      internalID: 1549516139201043657
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sparkling Blue Diamond Gem Pile_24
+      rect:
+        serializedVersion: 2
+        x: 1276
+        y: 0
+        width: 22
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6c2ceb895cc071ac0800000000000000
+      internalID: -3884622110773034298
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Sparkling Blue Diamond Gem Pile_0: 1580790130810108813
+      Sparkling Blue Diamond Gem Pile_1: 5722386510214724411
+      Sparkling Blue Diamond Gem Pile_10: -682588428347833025
+      Sparkling Blue Diamond Gem Pile_11: -8728215166460731879
+      Sparkling Blue Diamond Gem Pile_12: -3633635343137605501
+      Sparkling Blue Diamond Gem Pile_13: -4714272799693680439
+      Sparkling Blue Diamond Gem Pile_14: 861802588506785515
+      Sparkling Blue Diamond Gem Pile_15: 5955596011461967436
+      Sparkling Blue Diamond Gem Pile_16: 2989126070109691832
+      Sparkling Blue Diamond Gem Pile_17: 9073072163364617343
+      Sparkling Blue Diamond Gem Pile_18: -7526574149547029522
+      Sparkling Blue Diamond Gem Pile_19: -2974406359229334329
+      Sparkling Blue Diamond Gem Pile_2: 7239965218746224675
+      Sparkling Blue Diamond Gem Pile_20: 1006524119833852118
+      Sparkling Blue Diamond Gem Pile_21: 837275294768161275
+      Sparkling Blue Diamond Gem Pile_22: 1507723101425388308
+      Sparkling Blue Diamond Gem Pile_23: 1549516139201043657
+      Sparkling Blue Diamond Gem Pile_24: -3884622110773034298
+      Sparkling Blue Diamond Gem Pile_3: 562766421954653640
+      Sparkling Blue Diamond Gem Pile_4: 1096310206080583794
+      Sparkling Blue Diamond Gem Pile_5: -2237676205980337597
+      Sparkling Blue Diamond Gem Pile_6: 2011441196389701172
+      Sparkling Blue Diamond Gem Pile_7: 8326904312178731889
+      Sparkling Blue Diamond Gem Pile_8: 5173535647587533512
+      Sparkling Blue Diamond Gem Pile_9: 3518819103264487400
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
