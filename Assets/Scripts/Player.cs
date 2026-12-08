@@ -128,24 +128,25 @@ public class Player : MonoBehaviour
 
     void Update()
     {
-        if (stun == true)
+        if (stun)
         {
             playerAnim.SetFloat("moveX", -1f);
             runAudioSource.Stop();
 
-            if (stunCooldown > 0)
+            stunCooldown -= Time.deltaTime;
+
+            if (stunCooldown <= 0f)
             {
-                stunCooldown -= Time.deltaTime;
-                return;
+                stunCooldown = 0f;
+                stun = false;
             }
             else
             {
-                stun = false;
-                stunCooldown = 3f;
+                return;
             }
         }
-        
-        if(ScreenManager.Instance.pause)
+
+        if (ScreenManager.Instance.pause)
         {
             playerAnim.SetFloat("moveX", -1f);
             runAudioSource.Stop();
@@ -298,14 +299,17 @@ public class Player : MonoBehaviour
         if (collision.gameObject.CompareTag("Lightning") || collision.gameObject.transform.root.CompareTag("Lightning"))
         {
             TakeDamage(200f);
-            stunCooldown += 3;
-            if (collision.gameObject.CompareTag("Lightning") || collision.gameObject.transform.root.CompareTag("Lightning"))
+
+            stun = true;
+            stunCooldown = 3f;
+
+            if (stunEffect != null)
             {
-                TakeDamage(200f);
                 GameObject stunicon = Instantiate(stunEffect, transform.position, Quaternion.Euler(-90, 0, 0));
+
                 stunIconTransform = stunicon.transform;
+
                 Destroy(stunicon, stunCooldown);
-                stun = true;
             }
         }
 
