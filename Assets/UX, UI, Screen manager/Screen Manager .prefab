@@ -48,8 +48,10 @@ MonoBehaviour:
   goldMining: 0
   diamondMining: 0
   pause: 0
-  maxCount: 600
+  maxCount: 180
   winScreen:
+  - {fileID: 0}
+  - {fileID: 0}
   - {fileID: 0}
   - {fileID: 0}
   - {fileID: 0}
@@ -60,11 +62,18 @@ MonoBehaviour:
   - {fileID: 0}
   - {fileID: 0}
   - {fileID: 0}
+  - {fileID: 0}
+  - {fileID: 0}
   setting: {fileID: 0}
   chiSo: {fileID: 0}
   showGoldReward: {fileID: 794719004861115657, guid: 51d882aa52a833446bb365e2f570e0e3, type: 3}
   showDiamondReward: {fileID: 794719004861115657, guid: 03330dbb992a0a946b9a8cfbbe9d613b, type: 3}
   backHomeButton: {fileID: 0}
+  restartButton: {fileID: 0}
+  settingButton: {fileID: 0}
+  chiSoButton: {fileID: 0}
+  outSettingButton: {fileID: 0}
+  outChiSoButton: {fileID: 0}
   kill: {fileID: 0}
   chisoHP: {fileID: 0}
   chisoATK: {fileID: 0}
@@ -72,3 +81,4 @@ MonoBehaviour:
   diamondInLevel: {fileID: 0}
   timerText: {fileID: 0}
   chiSoText: {fileID: 0}
+  winTimeText: {fileID: 0}

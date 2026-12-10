@@ -25,14 +25,14 @@ public class SoundManager : MonoBehaviour
     [Header("Audio Sources")]
     [SerializeField] private AudioSource audioSource;
     [SerializeField] private AudioSource gameplayAudioSource;
-
-    [Header("UI Controls")]
+ [Header("UI Controls")]
     [SerializeField] private Toggle soundToggle;
     [SerializeField] private Slider backgroundSlider;
     [SerializeField] private Slider sfxSlider;
     [SerializeField] private Slider gameplaySlider;
     [SerializeField] private Slider volumeSlider;
 
+   
     [Header("Default Values")]
     [Range(0f, 1f)]
     [SerializeField] private float defaultMasterVolume = 1f;
@@ -102,6 +102,61 @@ public class SoundManager : MonoBehaviour
         if (currentUI != null)
         {
             SetupUIControls(currentUI);
+        }
+    }
+
+    public void SetLevelUI(LevelUIReferences ui)
+    {
+        if (ui == null) return;
+
+        if (soundToggle != null) soundToggle.onValueChanged.RemoveListener(OnSoundToggleChanged);
+
+        if (volumeSlider != null) volumeSlider.onValueChanged.RemoveListener(OnMasterVolumeChanged);
+
+        if (backgroundSlider != null) backgroundSlider.onValueChanged.RemoveListener(OnBackgroundVolumeChanged);
+
+        if (sfxSlider != null) sfxSlider.onValueChanged.RemoveListener(OnSFXVolumeChanged);
+
+        if (gameplaySlider != null) gameplaySlider.onValueChanged.RemoveListener(OnGameplayVolumeChanged);
+
+        soundToggle = ui.soundToggle;
+        volumeSlider = ui.masterVolumeSlider;
+        backgroundSlider = ui.backgroundSlider;
+        sfxSlider = ui.sfxSlider;
+        gameplaySlider = ui.gameplaySlider;
+
+        if (soundToggle != null)
+        {
+            soundToggle.SetIsOnWithoutNotify(isSoundEnabled);
+            soundToggle.onValueChanged.AddListener(OnSoundToggleChanged);
+        }
+
+        // Master Volume
+        if (volumeSlider != null)
+        {
+            volumeSlider.SetValueWithoutNotify(masterVolume);
+            volumeSlider.onValueChanged.AddListener(OnMasterVolumeChanged);
+        }
+
+        // Background
+        if (backgroundSlider != null)
+        {
+            backgroundSlider.SetValueWithoutNotify(backgroundVolume);
+            backgroundSlider.onValueChanged.AddListener(OnBackgroundVolumeChanged);
+        }
+
+        // SFX
+        if (sfxSlider != null)
+        {
+            sfxSlider.SetValueWithoutNotify(sfxVolume);
+            sfxSlider.onValueChanged.AddListener(OnSFXVolumeChanged);
+        }
+
+        // Gameplay
+        if (gameplaySlider != null)
+        {
+            gameplaySlider.SetValueWithoutNotify(gameplayVolume);
+            gameplaySlider.onValueChanged.AddListener(OnGameplayVolumeChanged);
         }
     }
 

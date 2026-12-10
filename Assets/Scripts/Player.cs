@@ -126,6 +126,17 @@ public class Player : MonoBehaviour
         playerSound = GetComponent<AudioSource>();
     }
 
+    public void SetUI(LevelUIReferences ui)
+    {
+        if (ui == null) return;
+
+        cooldownOverlay = ui.cooldownOverlay;
+        cooldownText = ui.cooldownText;
+
+        cooldownOverlay1 = ui.cooldownOverlay1;
+        cooldownText1 = ui.cooldownText1;
+    }
+
     void Update()
     {
         if (stun)

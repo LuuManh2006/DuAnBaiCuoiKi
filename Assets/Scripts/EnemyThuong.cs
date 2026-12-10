@@ -151,7 +151,6 @@ public class EnemyThuong : MonoBehaviour
                     enemyAnim.SetBool("Duoi", true);
                 }
             }
-
             return;
         }
 

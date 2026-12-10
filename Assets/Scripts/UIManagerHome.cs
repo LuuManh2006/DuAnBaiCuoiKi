@@ -37,7 +37,7 @@ public class UIManagerHome : MonoBehaviour
 
     private void Start()
     {
-        PlayerPrefs.SetInt("MaxUnlockedLevel", 20);
+        PlayerPrefs.SetInt("MaxUnlockedLevel", 30);
         PlayerPrefs.Save();
 
         RefreshLevelButtons();
@@ -256,36 +256,53 @@ public class UIManagerHome : MonoBehaviour
         }
     }
 
-    private void LoadLevel(int level)
+    private void LoadLevel(int sceneIndex, int actualLevel)
     {
         int maxUnlockedLevel = PlayerPrefs.GetInt("MaxUnlockedLevel", 1);
 
-        if (level > maxUnlockedLevel)
+        if (actualLevel > maxUnlockedLevel)
         {
             return;
         }
+        PlayerPrefs.SetInt("CurrentLevel", actualLevel);
+        PlayerPrefs.Save();
 
-        SceneManager.LoadScene("Lv " + level);
+        SceneManager.LoadScene("Lv " + sceneIndex);
     }
 
-    public void Level1() { LoadLevel(1); }
-    public void Level2() { LoadLevel(2); }
-    public void Level3() { LoadLevel(3); }
-    public void Level4() { LoadLevel(4); }
-    public void Level5() { LoadLevel(5); }
-    public void Level6() { LoadLevel(6); }
-    public void Level7() { LoadLevel(7); }
-    public void Level8() { LoadLevel(8); }
-    public void Level9() { LoadLevel(9); }
-    public void Level10() { LoadLevel(10); }
-    public void Level11() { LoadLevel(11); }
-    public void Level12() { LoadLevel(12); }
-    public void Level13() { LoadLevel(13); }
-    public void Level14() { LoadLevel(14); }
-    public void Level15() { LoadLevel(15); }
-    public void Level16() { LoadLevel(16); }
-    public void Level17() { LoadLevel(17); }
-    public void Level18() { LoadLevel(18); }
-    public void Level19() { LoadLevel(19); }
-    public void Level20() { LoadLevel(20); }
+    public void Level1() { LoadLevel(1, 1); }
+    public void Level2() { LoadLevel(1, 2); }
+    public void Level3() { LoadLevel(1, 3); }
+    public void Level4() { LoadLevel(1, 4); }
+    public void Level5() { LoadLevel(1, 5); }
+
+    public void Level6() { LoadLevel(2, 6); }
+    public void Level7() { LoadLevel(2, 7); }
+    public void Level8() { LoadLevel(2, 8); }
+    public void Level9() { LoadLevel(2, 9); }
+    public void Level10() { LoadLevel(2, 10); }
+
+    public void Level11() { LoadLevel(3, 11); }
+    public void Level12() { LoadLevel(3, 12); }
+    public void Level13() { LoadLevel(3, 13); }
+    public void Level14() { LoadLevel(3, 14); }
+    public void Level15() { LoadLevel(3, 15); }
+
+    public void Level16() { LoadLevel(4, 16); }
+    public void Level17() { LoadLevel(4, 17); }
+    public void Level18() { LoadLevel(4, 18); }
+    public void Level19() { LoadLevel(4, 19); }
+    public void Level20() { LoadLevel(4, 20); }
+
+    public void Level21() { LoadLevel(5, 21); }
+    public void Level22() { LoadLevel(5, 22); }
+    public void Level23() { LoadLevel(5, 23); }
+    public void Level24() { LoadLevel(5, 24); }
+    public void Level25() { LoadLevel(5, 25); }
+
+    public void Level26() { LoadLevel(6, 26); }
+    public void Level27() { LoadLevel(6, 27); }
+    public void Level28() { LoadLevel(6, 28); }
+    public void Level29() { LoadLevel(6, 29); }
+    public void Level30() { LoadLevel(6, 30); }
 }

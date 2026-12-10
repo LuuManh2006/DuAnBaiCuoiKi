@@ -8,6 +8,8 @@ public class ResponsiveUI : MonoBehaviour
 
     public UIManagerHome uiManager;
     public GachaVideo gachaVideoManager;
+    public ScreenManager screenManager;
+    public Player player;
 
     private int lastWidth;
     private int lastHeight;
@@ -35,21 +37,33 @@ public class ResponsiveUI : MonoBehaviour
     public void Set16_9()
     {
         Screen.SetResolution(1920, 1080, FullScreenMode.Windowed);
-        uiManager.pause = false;
+        UnpauseUI();
     }
 
     public void Set3_4()
     {
         Screen.SetResolution(720, 960, FullScreenMode.Windowed);
-        uiManager.pause = false;
+        UnpauseUI();
     }
 
     public void Set21_9()
     {
         Screen.SetResolution(1920, 823, FullScreenMode.Windowed);
-        uiManager.pause = false;
+        UnpauseUI();
     }
 
+    private void UnpauseUI()
+    {
+        if (uiManager != null)
+        {
+            uiManager.pause = false;
+        }
+
+        if (screenManager != null)
+        {
+            screenManager.pause = false;
+        }
+    }
 
     void UpdateUI()
     {
@@ -74,18 +88,44 @@ public class ResponsiveUI : MonoBehaviour
         UI_3_4.SetActive(selectedUI == UI_3_4);
         UI_21_9.SetActive(selectedUI == UI_21_9);
 
-        HomeUIReferences references = selectedUI.GetComponent<HomeUIReferences>();
+        HomeUIReferences homeReferences = selectedUI.GetComponent<HomeUIReferences>();
 
-        if (references == null)
+        if (homeReferences != null)
         {
-            return;
+            if (uiManager != null)
+            {
+                uiManager.SetUI(homeReferences);
+            }
+
+            if (gachaVideoManager != null)
+            {
+                gachaVideoManager.SetUI(homeReferences);
+            }
+
+            if (SoundManager.Instance != null)
+            {
+                SoundManager.Instance.SetUI(homeReferences);
+            }
         }
 
-        uiManager.SetUI(references);
-        gachaVideoManager.SetUI(references);
-        if (SoundManager.Instance != null)
+        LevelUIReferences levelReferences = selectedUI.GetComponent<LevelUIReferences>();
+
+        if (levelReferences != null)
         {
-            SoundManager.Instance.SetUI(references);
+            if (screenManager != null)
+            {
+                screenManager.SetUI(levelReferences);
+            }
+
+            if (player != null)
+            {
+                player.SetUI(levelReferences);
+            }
+
+            if (SoundManager.Instance != null)
+            {
+                SoundManager.Instance.SetLevelUI(levelReferences);
+            }
         }
     }
 

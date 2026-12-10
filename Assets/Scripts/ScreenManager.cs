@@ -1,4 +1,4 @@
-﻿using System.Threading;
+﻿using UnityEngine.UI;
 using TMPro;
 using UnityEngine;
 using UnityEngine.SceneManagement;
@@ -22,7 +22,14 @@ public class ScreenManager : MonoBehaviour
     public GameObject chiSo;
     public GameObject showGoldReward;
     public GameObject showDiamondReward;
-    public GameObject backHomeButton;
+
+    public Button backHomeButton;
+    public Button restartButton;
+    public Button settingButton;
+    public Button chiSoButton;
+    public Button outSettingButton;
+    public Button outChiSoButton;
+
     public TextMeshProUGUI kill;
     public TextMeshProUGUI chisoHP;
     public TextMeshProUGUI chisoATK;
@@ -30,6 +37,7 @@ public class ScreenManager : MonoBehaviour
     public TextMeshProUGUI diamondInLevel;
     public TextMeshProUGUI timerText;
     public TextMeshProUGUI chiSoText;
+    public TextMeshProUGUI winTimeText;
 
     private float timeElapsed;
 
@@ -43,6 +51,70 @@ public class ScreenManager : MonoBehaviour
     {
         player = FindFirstObjectByType<Player>();
     }
+
+    public void SetUI(LevelUIReferences ui)
+    {
+        if (ui == null) return;
+
+        if (settingButton != null)
+            settingButton.onClick.RemoveListener(Setting);
+
+        if (chiSoButton != null)
+            chiSoButton.onClick.RemoveListener(Chiso);
+
+        if (outSettingButton != null)
+            outSettingButton.onClick.RemoveListener(OffSetting);
+
+        if (outChiSoButton != null)
+            outChiSoButton.onClick.RemoveListener(OffChiso);
+
+        if (backHomeButton != null)
+            backHomeButton.onClick.RemoveListener(BackHome);
+
+        if (restartButton != null)
+            restartButton.onClick.RemoveListener(RestartLevel);
+
+        winScreen = ui.winScreen;
+        loseScreen = ui.loseScreen;
+
+        setting = ui.setting;
+        chiSo = ui.chiSo;
+
+        backHomeButton = ui.backHomeButton;
+        restartButton = ui.restartButton;
+        settingButton = ui.settingButton;
+        chiSoButton = ui.chiSoButton;
+        outSettingButton = ui.outSettingButton;
+        outChiSoButton = ui.outChiSoButton;
+
+        kill = ui.kill;
+        chisoHP = ui.chisoHP;
+        chisoATK = ui.chisoATK;
+        goldInLevel = ui.goldInLevel;
+        diamondInLevel = ui.diamondInLevel;
+        timerText = ui.timerText;
+        chiSoText = ui.chiSoText;
+        winTimeText = ui.winTimeText;
+
+        if (settingButton != null)
+            settingButton.onClick.AddListener(Setting);
+
+        if (chiSoButton != null)
+            chiSoButton.onClick.AddListener(Chiso);
+
+        if (outSettingButton != null)
+            outSettingButton.onClick.AddListener(OffSetting);
+
+        if (outChiSoButton != null)
+            outChiSoButton.onClick.AddListener(OffChiso);
+
+        if (backHomeButton != null)
+            backHomeButton.onClick.AddListener(BackHome);
+
+        if (restartButton != null)
+            restartButton.onClick.AddListener(RestartLevel);
+    }
+
     void Update()
     {
         kill.text = count.ToString() + "/" + maxCount.ToString();
@@ -54,16 +126,27 @@ public class ScreenManager : MonoBehaviour
             + "ATK: " + player.ATKplayer.ToString() + "\n"
             + "DEF: " + player.DEFplayer.ToString() + "\n"
             + "Crit rate: " + player.critRateplayer.ToString() + "%";
-        
-        timeElapsed += Time.deltaTime;
-        int minutes = Mathf.FloorToInt(timeElapsed / 60);
-        int seconds = Mathf.FloorToInt(timeElapsed % 60);
-        timerText.text = string.Format("{0:00}:{1:00}", minutes, seconds);
+
+        if (!pause && !resultShown)
+        {
+            timeElapsed += Time.deltaTime;
+        }
+
+        timerText.text = FormatTime(timeElapsed);
 
         if (count >= maxCount && !resultShown)
         {
             resultShown = true;
             pause = true;
+
+            string finishTime = FormatTime(timeElapsed);
+
+            timerText.text = finishTime;
+
+            if (winTimeText != null)
+            {
+                winTimeText.text = finishTime;
+            }
 
             UnlockNextLevel();
 
@@ -79,11 +162,26 @@ public class ScreenManager : MonoBehaviour
             chisoHP.text = "HP: 0";
             pause = true;
 
+            string finishTime = FormatTime(timeElapsed);
+            timerText.text = finishTime;
+            if (winTimeText != null)
+            {
+                winTimeText.text = finishTime;
+            }
             for (int i = 0; i < loseScreen.Length; i++)
             {
                 loseScreen[i].SetActive(true);
             }
         }
+    }
+
+    private string FormatTime(float time)
+    {
+        int totalSeconds = Mathf.FloorToInt(time);
+        int minutes = totalSeconds / 60;
+        int seconds = totalSeconds % 60;
+
+        return string.Format("{0:00}:{1:00}", minutes, seconds);
     }
 
     public void BackHome()
@@ -95,14 +193,16 @@ public class ScreenManager : MonoBehaviour
     public void Setting()
     {
         setting.SetActive(true);
-        backHomeButton.SetActive(true);
+        backHomeButton.gameObject.SetActive(true);
+        restartButton.gameObject.SetActive(true);
         pause = true;
     }
 
     public void OffSetting()
     {
         setting.SetActive(false);
-        backHomeButton.SetActive(false);
+        backHomeButton.gameObject.SetActive(false);
+        restartButton.gameObject.SetActive(false);
         pause = false;
     }
     public void Chiso()
@@ -175,5 +275,16 @@ public class ScreenManager : MonoBehaviour
 
             yield return null;
         }
+    }
+
+    public void RestartLevel()
+    {
+        Time.timeScale = 1f;
+
+        pause = false;
+
+        Scene currentScene = SceneManager.GetActiveScene();
+
+        SceneManager.LoadScene(currentScene.name);
     }
 }

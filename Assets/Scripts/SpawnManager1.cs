@@ -6,7 +6,6 @@ using System.Collections.Generic;
 public class SpawnManager1 : MonoBehaviour
 {
     [Header("Bat tat cac he thong")]
-    public bool enableNormalEnemySpawn = true;
     public bool enableMeteor = false;
     public bool enableLightning = false;
     public bool enablePortal = false;
@@ -20,31 +19,10 @@ public class SpawnManager1 : MonoBehaviour
     public AudioClip lightningSound;
     public AudioClip portalSound;
 
-    private float spawnInterval = 1f;
-    private float waveDuration = 60f;
-
-    private int currentIndex = 0;
-    private float waveTimer = 0f;
-    private float spawnTimer = 0f;
-
     public float RightX;
     public float LeftX;
     public float Y;
     public float Z;
-
-    public AudioClip waveSound;
-
-    private EnemyType[] spawnOrder =
-    {
-        EnemyType.Slime,
-        EnemyType.Rat,
-        EnemyType.FlyingEye,
-        EnemyType.Mimic,
-        EnemyType.Mushroom,
-        EnemyType.Bat,
-        EnemyType.Goblin,
-        EnemyType.Skeleton
-    };
 
     private EnemyLevelStats stats;
 
@@ -89,20 +67,15 @@ public class SpawnManager1 : MonoBehaviour
 
         CacheEnemyPrefabs();
 
-        if (enableNormalEnemySpawn && spawnOrder.Length > 0)
+        if (enablePortal)
         {
-            SpawnEnemy(spawnOrder[currentIndex]);
+            SpawnPortal();
         }
     }
 
     private void Update()
     {
         if (IsPaused()) return;
-
-        if (enableNormalEnemySpawn)
-        {
-            UpdateNormalEnemySpawn();
-        }
 
         if (enableMeteor)
         {
@@ -141,33 +114,6 @@ public class SpawnManager1 : MonoBehaviour
     private bool IsPaused()
     {
         return ScreenManager.Instance != null && ScreenManager.Instance.pause;
-    }
-
-    private void UpdateNormalEnemySpawn()
-    {
-        if (currentIndex >= spawnOrder.Length) return;
-
-        waveTimer += Time.deltaTime;
-        spawnTimer += Time.deltaTime;
-
-        if (waveTimer >= waveDuration)
-        {
-            waveTimer = 0f;
-            currentIndex++;
-
-            if (audioSource != null && waveSound != null)
-            {
-                audioSource.PlayOneShot(waveSound, 1f);
-            }
-
-            if (currentIndex >= spawnOrder.Length) return;
-        }
-
-        if (spawnTimer >= spawnInterval)
-        {
-            spawnTimer = 0f;
-            SpawnEnemy(spawnOrder[currentIndex]);
-        }
     }
 
     private void SpawnMeteor()
@@ -329,31 +275,6 @@ public class SpawnManager1 : MonoBehaviour
                 validEnemyPrefabs.Add(prefab);
             }
         }
-    }
-
-    private void SpawnEnemy(EnemyType type)
-    {
-        GameObject prefab = null;
-
-        foreach (GameObject p in validEnemyPrefabs)
-        {
-            EnemyThuong e = p.GetComponent<EnemyThuong>();
-
-            if (e != null && e.enemyType == type)
-            {
-                prefab = p;
-                break;
-            }
-        }
-
-        if (prefab == null) return;
-
-        float minX = Mathf.Min(LeftX, RightX);
-        float maxX = Mathf.Max(LeftX, RightX);
-
-        Vector3 spawnPos = new Vector3( Random.Range(minX, maxX), Y, Z);
-
-        SpawnEnemyPrefab(prefab, spawnPos);
     }
 
     private void SpawnEnemyPrefab(GameObject prefab, Vector3 spawnPos)
